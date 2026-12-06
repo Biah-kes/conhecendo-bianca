@@ -1,0 +1,362 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+:root {
+    --pink: #e8a6b9;
+    --light: #fff4f6;
+    --dark: #593b48;
+    --white: #ffffff;
+    --rose: #c87891;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: var(--light);
+    color: var(--dark);
+}
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background: rgba(255,244,246,0.95);
+    backdrop-filter: blur(10px);
+}
+
+.logo {
+    font-family: 'DM Serif Display', serif;
+    font-size: 30px;
+    color: var(--rose);
+    text-decoration: none;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    text-decoration: none;
+    color: var(--dark);
+    font-size: 13px;
+    transition: .3s;
+}
+
+nav a:hover {
+    color: var(--rose);
+}
+
+.hero {
+    min-height: 85vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    position: relative;
+    padding: 60px 20px;
+    background:
+        linear-gradient(rgba(255,225,234,.75),
+        rgba(255,225,234,.75)),
+        url("https://images.unsplash.com/photo-1494783367193-149034c05e8f?w=1600")
+        center/cover;
+    animation: appear 1.2s ease;
+}
+
+.hero h1 {
+    font-family: 'DM Serif Display', serif;
+    font-size: clamp(55px, 9vw, 100px);
+    line-height: 1.1;
+    margin: 20px 0;
+}
+
+.hero h1 span {
+    color: var(--rose);
+}
+
+.hero-content {
+    max-width: 750px;
+    animation: float 3s ease-in-out infinite;
+}
+
+.subtitle {
+    letter-spacing: 3px;
+    font-size: 11px;
+    color: var(--rose);
+    font-weight: 600;
+}
+
+.hero-content > p:not(.subtitle) {
+    margin-bottom: 30px;
+}
+
+.button {
+    display: inline-block;
+    background: var(--rose);
+    color: white;
+    text-decoration: none;
+    padding: 14px 28px;
+    border-radius: 30px;
+    transition: .3s;
+}
+
+.button:hover {
+    background: var(--dark);
+    transform: translateY(-4px);
+}
+
+.stamp {
+    position: absolute;
+    right: 8%;
+    bottom: 12%;
+    border: 2px dashed var(--rose);
+    border-radius: 50%;
+    padding: 25px;
+    color: var(--rose);
+    font-size: 12px;
+    transform: rotate(-12deg);
+}
+
+.section {
+    padding: 100px 10%;
+}
+
+.section h2 {
+    font-family: 'DM Serif Display', serif;
+    font-size: clamp(35px, 5vw, 55px);
+    margin: 15px 0 40px;
+}
+
+.about {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+    align-items: center;
+}
+
+.photo img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 150px 150px 20px 20px;
+}
+
+.text h3 {
+    font-family: 'DM Serif Display', serif;
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+.text p {
+    line-height: 1.9;
+    margin-bottom: 15px;
+}
+
+.quote {
+    color: var(--rose);
+    font-style: italic;
+}
+
+.pink {
+    background: #f8dce4;
+}
+
+.timeline {
+    border-left: 2px solid var(--rose);
+    padding-left: 30px;
+}
+
+.timeline-item {
+    margin-bottom: 40px;
+    position: relative;
+}
+
+.timeline-item::before {
+    content: "♡";
+    position: absolute;
+    left: -42px;
+    color: var(--rose);
+    font-size: 22px;
+}
+
+.timeline-item span {
+    font-size: 11px;
+    letter-spacing: 2px;
+    color: var(--rose);
+}
+
+.timeline-item h3 {
+    font-family: 'DM Serif Display', serif;
+    font-size: 27px;
+    margin: 8px 0;
+}
+
+.timeline-item p {
+    max-width: 650px;
+    line-height: 1.8;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.card {
+    background: white;
+    border-radius: 18px;
+    overflow: hidden;
+    padding-bottom: 25px;
+    box-shadow: 0 8px 25px rgba(100,50,70,.08);
+    transition: .4s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+}
+
+.card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.card h3 {
+    font-family: 'DM Serif Display', serif;
+    font-size: 25px;
+    padding: 20px 20px 10px;
+}
+
+.card p {
+    padding: 0 20px;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.travel {
+    padding: 120px 10%;
+    text-align: center;
+    color: white;
+    background:
+        linear-gradient(rgba(80,35,55,.65),
+        rgba(80,35,55,.65)),
+        url("https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=1600")
+        center/cover fixed;
+}
+
+.travel h2 {
+    font-family: 'DM Serif Display', serif;
+    font-size: clamp(35px, 6vw, 65px);
+    margin: 25px 0;
+}
+
+.travel p {
+    max-width: 650px;
+    margin: 15px auto;
+    line-height: 1.9;
+}
+
+.destinations {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-top: 35px;
+}
+
+.destinations span {
+    border: 1px solid white;
+    padding: 12px 20px;
+    border-radius: 30px;
+    font-size: 12px;
+}
+
+.conclusion {
+    text-align: center;
+}
+
+.conclusion p:not(.subtitle) {
+    max-width: 650px;
+    margin: 0 auto 30px;
+    line-height: 1.9;
+}
+
+.conclusion h3 {
+    font-family: 'DM Serif Display', serif;
+    color: var(--rose);
+    font-size: 28px;
+}
+
+footer {
+    text-align: center;
+    background: #593b48;
+    color: white;
+    padding: 30px;
+    font-size: 12px;
+    line-height: 2;
+}
+
+@keyframes float {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-10px);
+    }
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (max-width: 750px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav {
+        gap: 12px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    nav a {
+        font-size: 11px;
+    }
+
+    .about {
+        grid-template-columns: 1fr;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+    }
+
+    .stamp {
+        display: none;
+    }
+
+    .section {
+        padding: 70px 7%;
+    }
+
+    .travel {
+        background-attachment: scroll;
+    }
+}
